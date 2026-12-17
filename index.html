@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghostwork Labs | Talent moves in the dark..</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Ghostwork Labs</h1>
+      <p class="tagline">Talent moves in the dark..</p>
+      <nav>
+        <a href="#jobs">Roles</a>
+        <a href="#subscribe">Subscribe</a>
+        <a href="#monetize">For Companies</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>SaaS & Tech Sales / GTM Roles<br>with Real Comp & Insider Insights</h2>
+      <p>Exclusive US-focused job board and weekly newsletter. See base, OTE, equity, quota attainment, team size, tools, culture, and sales leadership before you apply.</p>
+      <a href="#subscribe" class="cta">Get Full Access — $49/mo</a>
+    </div>
+  </section>
+
+  <section id="jobs" class="jobs">
+    <div class="container">
+      <h2>Featured Roles</h2>
+      <p class="subtitle">Sample listings. Full details, application tracking, and new roles weekly for subscribers.</p>
+      <div class="job-grid">
+        <!-- Sample jobs -->
+        <div class="job-card">
+          <div class="badge">Highlighted</div>
+          <h3>Enterprise Account Executive</h3>
+          <p class="company">Aether SaaS • Remote US</p>
+          <p class="comp"><strong>OTE $280k</strong> | Base $140k | 0.15% equity</p>
+          <p class="insight">Series C, $45M ARR. Sales team of 22. Quota attainment 68% last year. CRM: Salesforce + Gong. Hiring manager: ex-Salesforce AE. Ramp 4-6 months.</p>
+          <button class="locked">Full Details & Apply (Subscribers)</button>
+        </div>
+        <div class="job-card">
+          <h3>Mid-Market AE</h3>
+          <p class="company">NexusAI • Hybrid SF / Remote</p>
+          <p class="comp"><strong>OTE $210k</strong> | Base $110k | 0.08% equity</p>
+          <p class="insight">Series B, product-led with strong sales assist. Team of 12 AEs. Tools: HubSpot, Outreach. High attainment culture.</p>
+          <button class="locked">Full Details & Apply (Subscribers)</button>
+        </div>
+        <div class="job-card">
+          <h3>Sales Development Manager</h3>
+          <p class="company">Vertex Tech • Remote US</p>
+          <p class="comp"><strong>OTE $160k</strong> | Base $110k</p>
+          <p class="insight">Building first SDR team. Reports to VP Sales. Opportunity to own process and tooling.</p>
+          <button class="locked">Full Details & Apply (Subscribers)</button>
+        </div>
+        <div class="job-card">
+          <h3>Sales Engineer</h3>
+          <p class="company">CloudForge • Remote US</p>
+          <p class="comp"><strong>OTE $220k</strong> | Base $150k</p>
+          <p class="insight">Technical win rate high. Works closely with enterprise AEs on $100k+ deals.</p>
+          <button class="locked">Full Details & Apply (Subscribers)</button>
+        </div>
+        <div class="job-card">
+          <h3>VP of Sales</h3>
+          <p class="company">Pulse Analytics • NYC / Remote</p>
+          <p class="comp"><strong>OTE $420k</strong> | Base $250k | 1.2% equity</p>
+          <p class="insight">Series B, scaling from $8M to $25M ARR. Current team of 8. Looking for operator who has scaled similar motion.</p>
+          <button class="locked">Full Details & Apply (Subscribers)</button>
+        </div>
+        <div class="job-card">
+          <h3>RevOps Lead</h3>
+          <p class="company">Horizon SaaS • Remote US</p>
+          <p class="comp"><strong>OTE $165k</strong> | Base $140k</p>
+          <p class="insight">Owns Salesforce + data stack. Growing team. Strong impact on forecast accuracy.</p>
+          <button class="locked">Full Details & Apply (Subscribers)</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" class="subscribe">
+    <div class="container">
+      <h2>Subscribe for Full Access</h2>
+      <p>Weekly newsletter + unlocked roles with compensation, team insights, and application tracking.</p>
+      <div class="pricing">
+        <div class="plan">
+          <h3>$49 / month</h3>
+          <p>Full job board + weekly newsletter</p>
+          <a href="#" class="cta" onclick="alert('Stripe payment link will be live soon. Contact ghostworklabs@gmail.com to get access.')">Subscribe Monthly</a>
+        </div>
+        <div class="plan featured">
+          <h3>$399 / year</h3>
+          <p>Save ~30% • Best value</p>
+          <a href="#" class="cta" onclick="alert('Stripe payment link will be live soon. Contact ghostworklabs@gmail.com to get access.')">Subscribe Yearly</a>
+        </div>
+      </div>
+      <form name="newsletter" method="POST" data-netlify="true" action="/">
+        <input type="hidden" name="form-name" value="newsletter">
+        <input type="email" name="email" placeholder="Your email for updates" required>
+        <button type="submit">Join Free Updates</button>
+      </form>
+      <p class="note">Free updates include high-level role alerts. Full insights require paid subscription.</p>
+    </div>
+  </section>
+
+  <section id="monetize" class="monetize">
+    <div class="container">
+      <h2>Monetization & Company Partnerships</h2>
+      <div class="layers">
+        <div class="layer">
+          <h3>1. Candidate Subscriptions</h3>
+          <p>Primary revenue. $49/mo or $399/yr for exclusive access to detailed roles and insights.</p>
+        </div>
+        <div class="layer">
+          <h3>2. Company Spotlight</h3>
+          <p>Companies pay to highlight roles: $1,500 per featured role or $5,000/month for unlimited spotlight placement at top of feed and newsletter.</p>
+          <form name="spotlight" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="spotlight">
+            <input type="text" name="company" placeholder="Company name" required>
+            <input type="email" name="email" placeholder="Contact email" required>
+            <textarea name="message" placeholder="Roles to highlight / details"></textarea>
+            <button type="submit">Request Spotlight</button>
+          </form>
+        </div>
+        <div class="layer">
+          <h3>3. Direct Placement Fees</h3>
+          <p>We represent candidates or track applications. Companies pay 15-25% of first-year OTE on successful hires sourced through Ghostwork Labs. Contained contingency.</p>
+          <form name="placement" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="placement">
+            <input type="text" name="company" placeholder="Company" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <textarea name="details" placeholder="Open roles or interest"></textarea>
+            <button type="submit">Discuss Placement</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>ghostworklabs@gmail.com</p>
+      <p>Talent moves in the dark..</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Ghostwork Labs. Talent moves in the dark..</p>
+    </div>
+  </footer>
+</body>
+</html>
